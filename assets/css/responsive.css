@@ -932,6 +932,14 @@
     padding: 70px 0px;
   }
 
+  .pb-1 {
+    padding-top: 110px;
+  }
+
+  .pt-1 {
+    padding-top: 0px !important;
+  }
+
   .industries-section{
     padding-bottom: 70px;
   }
