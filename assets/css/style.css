@@ -15147,3 +15147,24 @@ Responsive
         order: 3;
     }
 }
+
+
+
+
+.google-review img{
+    max-width: 180px;
+    height: auto;
+    transition: 0.3s ease;
+    border-radius: 10px;
+}
+
+.google-review img:hover{
+    transform: scale(1.05);
+}
+
+@media (max-width: 767px){
+
+    .google-review{
+        margin: 10px 0;
+    }
+}
