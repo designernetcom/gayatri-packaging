@@ -930,6 +930,7 @@
   .service-page-section,
   .service-details{
     padding: 70px 0px;
+    padding-bottom: 1px;
   }
 
   .pb-1 {
